@@ -171,7 +171,7 @@ RECOVERY_LIBRARY_SOURCE_FILES += \
     $(TARGET_OUT_SYSTEM_EXT_SHARED_LIBRARIES)/vendor.display.config@1.0.so \
     $(TARGET_OUT_SYSTEM_EXT_SHARED_LIBRARIES)/vendor.display.config@2.0.so
 
-TW_LOAD_VENDOR_MODULES := "adsp_loader_dlkm.ko camera.ko leds-qpnp-vibrator-ldo.ko"
+TW_LOAD_VENDOR_MODULES := "adsp_loader_dlkm.ko camera.ko leds-qpnp-vibrator-ldo.ko xiaomi_touch_notifier.ko xiaomi_touch.ko nvt_36672c.ko nvt_36672c_n19.ko fts_8720.ko fts_8725.ko goodix_core.ko"
 TW_LOAD_VENDOR_MODULES_EXCLUDE_GKI := true
 
 TW_SUPPORT_INPUT_AIDL_HAPTICS := true
